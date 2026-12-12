@@ -1,5 +1,5 @@
-# RH358 — mappe e schemi animati
+# RH358 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **RH358**.
+Corso **RH358** (Red Hat Services Management and Automation): una mappa interattiva (10 capitoli, 33 scene) e 33 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/rh358-slide/
