@@ -3,6 +3,7 @@
 !*/
 !*.html
 !README.md
+!LICENSE
 !.gitignore
 # Mai pubblicare
 **/sorgenti*/
